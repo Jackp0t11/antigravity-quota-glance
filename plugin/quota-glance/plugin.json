@@ -1,0 +1,7 @@
+{
+  "name": "quota-glance",
+  "displayName": "Quota Glance · 额度一览",
+  "version": "1.0.24",
+  "description": "原生风格额度内联胶囊，免改盘直显在底部模型选择器旁：数字字形内置 5h/7d 倒计时填充，窄屏自动切为当前选中模型单组直出。",
+  "suggestedPrompts": []
+}

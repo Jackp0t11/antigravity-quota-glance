@@ -1,0 +1,11 @@
+{
+  "command": "cmd.exe",
+  "args": [
+    "/c",
+    "run-sidecar.cmd"
+  ],
+  "restart_policy": "always",
+  "display_name": "Quota Glance",
+  "description": "本地额度取数与底部模型选择旁极简胶囊挂载服务（零改盘、不占侧边栏）。",
+  "has_web_ui": false
+}
